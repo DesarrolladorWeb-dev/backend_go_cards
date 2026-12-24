@@ -49,8 +49,13 @@ func New(pool *pgxpool.Pool) http.Handler {
 
 func (s *Server) allow(method string, next http.HandlerFunc) http.HandlerFunc {
 	return func(w http.ResponseWriter, r *http.Request) {
-		if r.Method != method {
+		// Render puede sondear la salud con HEAD; se atiende como GET.
+		isHeadOfGet := method == http.MethodGet && r.Method == http.MethodHead
+		if r.Method != method && !isHeadOfGet {
 			w.Header().Set("Allow", method)
+			if method == http.MethodGet {
+				w.Header().Set("Allow", "GET, HEAD")
+			}
 			writeError(w, http.StatusMethodNotAllowed, "Método no permitido.")
 			return
 		}
