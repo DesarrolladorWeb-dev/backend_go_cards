@@ -1,0 +1,13 @@
+# Binarios y archivos locales
+/server
+/server.exe
+*.exe
+*.test
+*.out
+.env
+.env.*
+!.env.example
+
+# Sistema
+.DS_Store
+Thumbs.db

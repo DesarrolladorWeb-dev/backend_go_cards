@@ -1,0 +1,1114 @@
+{
+  "version": 1,
+  "exam": "English",
+  "language": "en",
+  "decks": [
+    {
+      "id": "english_verbs_1",
+      "name": "MAZO 1",
+      "description": "100 verbos con imagen, pronunciación y audio.",
+      "cards": [
+        {
+          "id": "verb-abase",
+          "front": "abase",
+          "back": "",
+          "imageFront": "assets/verbs/abase_frente.png",
+          "imageBack": "assets/verbs/abase_reverso.png",
+          "audio": "assets/verbs/abase_audio.mp3",
+          "tags": [
+            "verbo"
+          ]
+        },
+        {
+          "id": "verb-abash",
+          "front": "abash",
+          "back": "",
+          "imageFront": "assets/verbs/abash_frente.png",
+          "imageBack": "assets/verbs/abash_reverso.png",
+          "audio": "assets/verbs/abash_audio.mp3",
+          "tags": [
+            "verbo"
+          ]
+        },
+        {
+          "id": "verb-abandon",
+          "front": "abandon",
+          "back": "",
+          "imageFront": "assets/verbs/abandon_frente.png",
+          "imageBack": "assets/verbs/abandon_reverso.png",
+          "audio": "assets/verbs/abandon_audio.mp3",
+          "tags": [
+            "verbo"
+          ]
+        },
+        {
+          "id": "verb-abide",
+          "front": "abide",
+          "back": "",
+          "imageFront": "assets/verbs/abide_frente.png",
+          "imageBack": "assets/verbs/abide_reverso.png",
+          "audio": "assets/verbs/abide_audio.mp3",
+          "tags": [
+            "verbo"
+          ]
+        },
+        {
+          "id": "verb-abbreviate",
+          "front": "abbreviate",
+          "back": "",
+          "imageFront": "assets/verbs/abbreviate_frente.png",
+          "imageBack": "assets/verbs/abbreviate_reverso.png",
+          "audio": "assets/verbs/abbreviate_audio.mp3",
+          "tags": [
+            "verbo"
+          ]
+        },
+        {
+          "id": "verb-abdicate",
+          "front": "abdicate",
+          "back": "",
+          "imageFront": "assets/verbs/abdicate_frente.png",
+          "imageBack": "assets/verbs/abdicate_reverso.png",
+          "audio": "assets/verbs/abdicate_audio.mp3",
+          "tags": [
+            "verbo"
+          ]
+        },
+        {
+          "id": "verb-abolish",
+          "front": "abolish",
+          "back": "",
+          "imageFront": "assets/verbs/abolish_frente.png",
+          "imageBack": "assets/verbs/abolish_reverso.png",
+          "audio": "assets/verbs/abolish_audio.mp3",
+          "tags": [
+            "verbo"
+          ]
+        },
+        {
+          "id": "verb-abrade",
+          "front": "abrade",
+          "back": "",
+          "imageFront": "assets/verbs/abrade_frente.png",
+          "imageBack": "assets/verbs/abrade_reverso.png",
+          "audio": "assets/verbs/abrade_audio.mp3",
+          "tags": [
+            "verbo"
+          ]
+        },
+        {
+          "id": "verb-abhor",
+          "front": "abhor",
+          "back": "",
+          "imageFront": "assets/verbs/abhor_frente.png",
+          "imageBack": "assets/verbs/abhor_reverso.png",
+          "audio": "assets/verbs/abhor_audio.mp3",
+          "tags": [
+            "verbo"
+          ]
+        },
+        {
+          "id": "verb-board",
+          "front": "board",
+          "back": "",
+          "imageFront": "assets/verbs/board_frente.png",
+          "imageBack": "assets/verbs/board_reverso.png",
+          "audio": "assets/verbs/board_audio.mp3",
+          "tags": [
+            "verbo"
+          ]
+        },
+        {
+          "id": "verb-abort",
+          "front": "abort",
+          "back": "",
+          "imageFront": "assets/verbs/abort_frente.png",
+          "imageBack": "assets/verbs/abort_reverso.png",
+          "audio": "assets/verbs/abort_audio.mp3",
+          "tags": [
+            "verbo"
+          ]
+        },
+        {
+          "id": "verb-abominate",
+          "front": "abominate",
+          "back": "",
+          "imageFront": "assets/verbs/abominate_frente.png",
+          "imageBack": "assets/verbs/abominate_reverso.png",
+          "audio": "assets/verbs/abominate_audio.mp3",
+          "tags": [
+            "verbo"
+          ]
+        },
+        {
+          "id": "verb-abound",
+          "front": "abound",
+          "back": "",
+          "imageFront": "assets/verbs/abound_frente.png",
+          "imageBack": "assets/verbs/abound_reverso.png",
+          "audio": "assets/verbs/abound_audio.mp3",
+          "tags": [
+            "verbo"
+          ]
+        },
+        {
+          "id": "verb-absolve",
+          "front": "absolve",
+          "back": "",
+          "imageFront": "assets/verbs/absolve_frente.png",
+          "imageBack": "assets/verbs/absolve_reverso.png",
+          "audio": "assets/verbs/absolve_audio.mp3",
+          "tags": [
+            "verbo"
+          ]
+        },
+        {
+          "id": "verb-absorb",
+          "front": "absorb",
+          "back": "",
+          "imageFront": "assets/verbs/absorb_frente.png",
+          "imageBack": "assets/verbs/absorb_reverso.png",
+          "audio": "assets/verbs/absorb_audio.mp3",
+          "tags": [
+            "verbo"
+          ]
+        },
+        {
+          "id": "verb-abstain",
+          "front": "abstain",
+          "back": "",
+          "imageFront": "assets/verbs/abstain_frente.png",
+          "imageBack": "assets/verbs/abstain_reverso.png",
+          "audio": "assets/verbs/abstain_audio.mp3",
+          "tags": [
+            "verbo"
+          ]
+        },
+        {
+          "id": "verb-abuse",
+          "front": "abuse",
+          "back": "",
+          "imageFront": "assets/verbs/abuse_frente.png",
+          "imageBack": "assets/verbs/abuse_reverso.png",
+          "audio": "assets/verbs/abuse_audio.mp3",
+          "tags": [
+            "verbo"
+          ]
+        },
+        {
+          "id": "verb-accept",
+          "front": "accept",
+          "back": "",
+          "imageFront": "assets/verbs/accept_frente.png",
+          "imageBack": "assets/verbs/accept_reverso.png",
+          "audio": "assets/verbs/accept_audio.mp3",
+          "tags": [
+            "verbo"
+          ]
+        },
+        {
+          "id": "verb-acclaim",
+          "front": "acclaim",
+          "back": "",
+          "imageFront": "assets/verbs/acclaim_frente.png",
+          "imageBack": "assets/verbs/acclaim_reverso.png",
+          "audio": "assets/verbs/acclaim_audio.mp3",
+          "tags": [
+            "verbo"
+          ]
+        },
+        {
+          "id": "verb-acclimatize",
+          "front": "acclimatize",
+          "back": "",
+          "imageFront": "assets/verbs/acclimatize_frente.png",
+          "imageBack": "assets/verbs/acclimatize_reverso.png",
+          "audio": "assets/verbs/acclimatize_audio.mp3",
+          "tags": [
+            "verbo"
+          ]
+        },
+        {
+          "id": "verb-accompany",
+          "front": "accompany",
+          "back": "",
+          "imageFront": "assets/verbs/accompany_frente.png",
+          "imageBack": "assets/verbs/accompany_reverso.png",
+          "audio": "assets/verbs/accompany_audio.mp3",
+          "tags": [
+            "verbo"
+          ]
+        },
+        {
+          "id": "verb-accumulate",
+          "front": "accumulate",
+          "back": "",
+          "imageFront": "assets/verbs/accumulate_frente.png",
+          "imageBack": "assets/verbs/accumulate_reverso.png",
+          "audio": "assets/verbs/accumulate_audio.mp3",
+          "tags": [
+            "verbo"
+          ]
+        },
+        {
+          "id": "verb-accuse",
+          "front": "accuse",
+          "back": "",
+          "imageFront": "assets/verbs/accuse_frente.png",
+          "imageBack": "assets/verbs/accuse_reverso.png",
+          "audio": "assets/verbs/accuse_audio.mp3",
+          "tags": [
+            "verbo"
+          ]
+        },
+        {
+          "id": "verb-acquaint",
+          "front": "acquaint",
+          "back": "",
+          "imageFront": "assets/verbs/acquaint_frente.png",
+          "imageBack": "assets/verbs/acquaint_reverso.png",
+          "audio": "assets/verbs/acquaint_audio.mp3",
+          "tags": [
+            "verbo"
+          ]
+        },
+        {
+          "id": "verb-act",
+          "front": "act",
+          "back": "",
+          "imageFront": "assets/verbs/act_frente.png",
+          "imageBack": "assets/verbs/act_reverso.png",
+          "audio": "assets/verbs/act_audio.mp3",
+          "tags": [
+            "verbo"
+          ]
+        },
+        {
+          "id": "verb-activate",
+          "front": "activate",
+          "back": "",
+          "imageFront": "assets/verbs/activate_frente.png",
+          "imageBack": "assets/verbs/activate_reverso.png",
+          "audio": "assets/verbs/activate_audio.mp3",
+          "tags": [
+            "verbo"
+          ]
+        },
+        {
+          "id": "verb-adapt",
+          "front": "adapt",
+          "back": "",
+          "imageFront": "assets/verbs/adapt_frente.png",
+          "imageBack": "assets/verbs/adapt_reverso.png",
+          "audio": "assets/verbs/adapt_audio.mp3",
+          "tags": [
+            "verbo"
+          ]
+        },
+        {
+          "id": "verb-add",
+          "front": "add",
+          "back": "",
+          "imageFront": "assets/verbs/add_frente.png",
+          "imageBack": "assets/verbs/add_reverso.png",
+          "audio": "assets/verbs/add_audio.mp3",
+          "tags": [
+            "verbo"
+          ]
+        },
+        {
+          "id": "verb-address",
+          "front": "address",
+          "back": "",
+          "imageFront": "assets/verbs/address_frente.png",
+          "imageBack": "assets/verbs/address_reverso.png",
+          "audio": "assets/verbs/address_audio.mp3",
+          "tags": [
+            "verbo"
+          ]
+        },
+        {
+          "id": "verb-adjudge",
+          "front": "adjudge",
+          "back": "",
+          "imageFront": "assets/verbs/adjudge_frente.png",
+          "imageBack": "assets/verbs/adjudge_reverso.png",
+          "audio": "assets/verbs/adjudge_audio.mp3",
+          "tags": [
+            "verbo"
+          ]
+        },
+        {
+          "id": "verb-adjust",
+          "front": "adjust",
+          "back": "",
+          "imageFront": "assets/verbs/adjust_frente.png",
+          "imageBack": "assets/verbs/adjust_reverso.png",
+          "audio": "assets/verbs/adjust_audio.mp3",
+          "tags": [
+            "verbo"
+          ]
+        },
+        {
+          "id": "verb-administer",
+          "front": "administer",
+          "back": "",
+          "imageFront": "assets/verbs/administer_frente.png",
+          "imageBack": "assets/verbs/administer_reverso.png",
+          "audio": "assets/verbs/administer_audio.mp3",
+          "tags": [
+            "verbo"
+          ]
+        },
+        {
+          "id": "verb-admire",
+          "front": "admire",
+          "back": "",
+          "imageFront": "assets/verbs/admire_frente.png",
+          "imageBack": "assets/verbs/admire_reverso.png",
+          "audio": "assets/verbs/admire_audio.mp3",
+          "tags": [
+            "verbo"
+          ]
+        },
+        {
+          "id": "verb-admit",
+          "front": "admit",
+          "back": "",
+          "imageFront": "assets/verbs/admit_frente.png",
+          "imageBack": "assets/verbs/admit_reverso.png",
+          "audio": "assets/verbs/admit_audio.mp3",
+          "tags": [
+            "verbo"
+          ]
+        },
+        {
+          "id": "verb-adopt",
+          "front": "adopt",
+          "back": "",
+          "imageFront": "assets/verbs/adopt_frente.png",
+          "imageBack": "assets/verbs/adopt_reverso.png",
+          "audio": "assets/verbs/adopt_audio.mp3",
+          "tags": [
+            "verbo"
+          ]
+        },
+        {
+          "id": "verb-adore",
+          "front": "adore",
+          "back": "",
+          "imageFront": "assets/verbs/adore_frente.png",
+          "imageBack": "assets/verbs/adore_reverso.png",
+          "audio": "assets/verbs/adore_audio.mp3",
+          "tags": [
+            "verbo"
+          ]
+        },
+        {
+          "id": "verb-adorn",
+          "front": "adorn",
+          "back": "",
+          "imageFront": "assets/verbs/adorn_frente.png",
+          "imageBack": "assets/verbs/adorn_reverso.png",
+          "audio": "assets/verbs/adorn_audio.mp3",
+          "tags": [
+            "verbo"
+          ]
+        },
+        {
+          "id": "verb-adulate",
+          "front": "adulate",
+          "back": "",
+          "imageFront": "assets/verbs/adulate_frente.png",
+          "imageBack": "assets/verbs/adulate_reverso.png",
+          "audio": "assets/verbs/adulate_audio.mp3",
+          "tags": [
+            "verbo"
+          ]
+        },
+        {
+          "id": "verb-adulterate",
+          "front": "adulterate",
+          "back": "",
+          "imageFront": "assets/verbs/adulterate_frente.png",
+          "imageBack": "assets/verbs/adulterate_reverso.png",
+          "audio": "assets/verbs/adulterate_audio.mp3",
+          "tags": [
+            "verbo"
+          ]
+        },
+        {
+          "id": "verb-advertise",
+          "front": "advertise",
+          "back": "",
+          "imageFront": "assets/verbs/advertise_frente.png",
+          "imageBack": "assets/verbs/advertise_reverso.png",
+          "audio": "assets/verbs/advertise_audio.mp3",
+          "tags": [
+            "verbo"
+          ]
+        },
+        {
+          "id": "verb-advise",
+          "front": "advise",
+          "back": "",
+          "imageFront": "assets/verbs/advise_frente.png",
+          "imageBack": "assets/verbs/advise_reverso.png",
+          "audio": "assets/verbs/advise_audio.mp3",
+          "tags": [
+            "verbo"
+          ]
+        },
+        {
+          "id": "verb-affect",
+          "front": "affect",
+          "back": "",
+          "imageFront": "assets/verbs/affect_frente.png",
+          "imageBack": "assets/verbs/affect_reverso.png",
+          "audio": "assets/verbs/affect_audio.mp3",
+          "tags": [
+            "verbo"
+          ]
+        },
+        {
+          "id": "verb-afford",
+          "front": "afford",
+          "back": "",
+          "imageFront": "assets/verbs/afford_frente.png",
+          "imageBack": "assets/verbs/afford_reverso.png",
+          "audio": "assets/verbs/afford_audio.mp3",
+          "tags": [
+            "verbo"
+          ]
+        },
+        {
+          "id": "verb-aggravate",
+          "front": "aggravate",
+          "back": "",
+          "imageFront": "assets/verbs/aggravate_frente.png",
+          "imageBack": "assets/verbs/aggravate_reverso.png",
+          "audio": "assets/verbs/aggravate_audio.mp3",
+          "tags": [
+            "verbo"
+          ]
+        },
+        {
+          "id": "verb-agree",
+          "front": "agree",
+          "back": "",
+          "imageFront": "assets/verbs/agree_frente.png",
+          "imageBack": "assets/verbs/agree_reverso.png",
+          "audio": "assets/verbs/agree_audio.mp3",
+          "tags": [
+            "verbo"
+          ]
+        },
+        {
+          "id": "verb-aim",
+          "front": "aim",
+          "back": "",
+          "imageFront": "assets/verbs/aim_frente.png",
+          "imageBack": "assets/verbs/aim_reverso.png",
+          "audio": "assets/verbs/aim_audio.mp3",
+          "tags": [
+            "verbo"
+          ]
+        },
+        {
+          "id": "verb-alarm",
+          "front": "alarm",
+          "back": "",
+          "imageFront": "assets/verbs/alarm_frente.png",
+          "imageBack": "assets/verbs/alarm_reverso.png",
+          "audio": "assets/verbs/alarm_audio.mp3",
+          "tags": [
+            "verbo"
+          ]
+        },
+        {
+          "id": "verb-allow",
+          "front": "allow",
+          "back": "",
+          "imageFront": "assets/verbs/allow_frente.png",
+          "imageBack": "assets/verbs/allow_reverso.png",
+          "audio": "assets/verbs/allow_audio.mp3",
+          "tags": [
+            "verbo"
+          ]
+        },
+        {
+          "id": "verb-alloy",
+          "front": "alloy",
+          "back": "",
+          "imageFront": "assets/verbs/alloy_frente.png",
+          "imageBack": "assets/verbs/alloy_reverso.png",
+          "audio": "assets/verbs/alloy_audio.mp3",
+          "tags": [
+            "verbo"
+          ]
+        },
+        {
+          "id": "verb-allude",
+          "front": "allude",
+          "back": "",
+          "imageFront": "assets/verbs/allude_frente.png",
+          "imageBack": "assets/verbs/allude_reverso.png",
+          "audio": "assets/verbs/allude_audio.mp3",
+          "tags": [
+            "verbo"
+          ]
+        },
+        {
+          "id": "verb-alter",
+          "front": "alter",
+          "back": "",
+          "imageFront": "assets/verbs/alter_frente.png",
+          "imageBack": "assets/verbs/alter_reverso.png",
+          "audio": "assets/verbs/alter_audio.mp3",
+          "tags": [
+            "verbo"
+          ]
+        },
+        {
+          "id": "verb-altercate",
+          "front": "altercate",
+          "back": "",
+          "imageFront": "assets/verbs/altercate_frente.png",
+          "imageBack": "assets/verbs/altercate_reverso.png",
+          "audio": "assets/verbs/altercate_audio.mp3",
+          "tags": [
+            "verbo"
+          ]
+        },
+        {
+          "id": "verb-alternate",
+          "front": "alternate",
+          "back": "",
+          "imageFront": "assets/verbs/alternate_frente.png",
+          "imageBack": "assets/verbs/alternate_reverso.png",
+          "audio": "assets/verbs/alternate_audio.mp3",
+          "tags": [
+            "verbo"
+          ]
+        },
+        {
+          "id": "verb-amortize",
+          "front": "amortize",
+          "back": "",
+          "imageFront": "assets/verbs/amortize_frente.png",
+          "imageBack": "assets/verbs/amortize_reverso.png",
+          "audio": "assets/verbs/amortize_audio.mp3",
+          "tags": [
+            "verbo"
+          ]
+        },
+        {
+          "id": "verb-amputate",
+          "front": "amputate",
+          "back": "",
+          "imageFront": "assets/verbs/amputate_frente.png",
+          "imageBack": "assets/verbs/amputate_reverso.png",
+          "audio": "assets/verbs/amputate_audio.mp3",
+          "tags": [
+            "verbo"
+          ]
+        },
+        {
+          "id": "verb-amuse",
+          "front": "amuse",
+          "back": "",
+          "imageFront": "assets/verbs/amuse_frente.png",
+          "imageBack": "assets/verbs/amuse_reverso.png",
+          "audio": "assets/verbs/amuse_audio.mp3",
+          "tags": [
+            "verbo"
+          ]
+        },
+        {
+          "id": "verb-analyse",
+          "front": "analyse",
+          "back": "",
+          "imageFront": "assets/verbs/analyse_frente.png",
+          "imageBack": "assets/verbs/analyse_reverso.png",
+          "audio": "assets/verbs/analyse_audio.mp3",
+          "tags": [
+            "verbo"
+          ]
+        },
+        {
+          "id": "verb-animate",
+          "front": "animate",
+          "back": "",
+          "imageFront": "assets/verbs/animate_frente.png",
+          "imageBack": "assets/verbs/animate_reverso.png",
+          "audio": "assets/verbs/animate_audio.mp3",
+          "tags": [
+            "verbo"
+          ]
+        },
+        {
+          "id": "verb-announce",
+          "front": "announce",
+          "back": "",
+          "imageFront": "assets/verbs/announce_frente.png",
+          "imageBack": "assets/verbs/announce_reverso.png",
+          "audio": "assets/verbs/announce_audio.mp3",
+          "tags": [
+            "verbo"
+          ]
+        },
+        {
+          "id": "verb-annoy",
+          "front": "annoy",
+          "back": "",
+          "imageFront": "assets/verbs/annoy_frente.png",
+          "imageBack": "assets/verbs/annoy_reverso.png",
+          "audio": "assets/verbs/annoy_audio.mp3",
+          "tags": [
+            "verbo"
+          ]
+        },
+        {
+          "id": "verb-answer",
+          "front": "answer",
+          "back": "",
+          "imageFront": "assets/verbs/answer_frente.png",
+          "imageBack": "assets/verbs/answer_reverso.png",
+          "audio": "assets/verbs/answer_audio.mp3",
+          "tags": [
+            "verbo"
+          ]
+        },
+        {
+          "id": "verb-antecede",
+          "front": "antecede",
+          "back": "",
+          "imageFront": "assets/verbs/antecede_frente.png",
+          "imageBack": "assets/verbs/antecede_reverso.png",
+          "audio": "assets/verbs/antecede_audio.mp3",
+          "tags": [
+            "verbo"
+          ]
+        },
+        {
+          "id": "verb-anticipate",
+          "front": "anticipate",
+          "back": "",
+          "imageFront": "assets/verbs/anticipate_frente.png",
+          "imageBack": "assets/verbs/anticipate_reverso.png",
+          "audio": "assets/verbs/anticipate_audio.mp3",
+          "tags": [
+            "verbo"
+          ]
+        },
+        {
+          "id": "verb-apologize",
+          "front": "apologize",
+          "back": "",
+          "imageFront": "assets/verbs/apologize_frente.png",
+          "imageBack": "assets/verbs/apologize_reverso.png",
+          "audio": "assets/verbs/apologize_audio.mp3",
+          "tags": [
+            "verbo"
+          ]
+        },
+        {
+          "id": "verb-appall",
+          "front": "appall",
+          "back": "",
+          "imageFront": "assets/verbs/appall_frente.png",
+          "imageBack": "assets/verbs/appall_reverso.png",
+          "audio": "assets/verbs/appall_audio.mp3",
+          "tags": [
+            "verbo"
+          ]
+        },
+        {
+          "id": "verb-appeal",
+          "front": "appeal",
+          "back": "",
+          "imageFront": "assets/verbs/appeal_frente.png",
+          "imageBack": "assets/verbs/appeal_reverso.png",
+          "audio": "assets/verbs/appeal_audio.mp3",
+          "tags": [
+            "verbo"
+          ]
+        },
+        {
+          "id": "verb-appear",
+          "front": "appear",
+          "back": "",
+          "imageFront": "assets/verbs/appear_frente.png",
+          "imageBack": "assets/verbs/appear_reverso.png",
+          "audio": "assets/verbs/appear_audio.mp3",
+          "tags": [
+            "verbo"
+          ]
+        },
+        {
+          "id": "verb-applaud",
+          "front": "applaud",
+          "back": "",
+          "imageFront": "assets/verbs/applaud_frente.png",
+          "imageBack": "assets/verbs/applaud_reverso.png",
+          "audio": "assets/verbs/applaud_audio.mp3",
+          "tags": [
+            "verbo"
+          ]
+        },
+        {
+          "id": "verb-apply",
+          "front": "apply",
+          "back": "",
+          "imageFront": "assets/verbs/apply_frente.png",
+          "imageBack": "assets/verbs/apply_reverso.png",
+          "audio": "assets/verbs/apply_audio.mp3",
+          "tags": [
+            "verbo"
+          ]
+        },
+        {
+          "id": "verb-appraise",
+          "front": "appraise",
+          "back": "",
+          "imageFront": "assets/verbs/appraise_frente.png",
+          "imageBack": "assets/verbs/appraise_reverso.png",
+          "audio": "assets/verbs/appraise_audio.mp3",
+          "tags": [
+            "verbo"
+          ]
+        },
+        {
+          "id": "verb-appreciate",
+          "front": "appreciate",
+          "back": "",
+          "imageFront": "assets/verbs/appreciate_frente.png",
+          "imageBack": "assets/verbs/appreciate_reverso.png",
+          "audio": "assets/verbs/appreciate_audio.mp3",
+          "tags": [
+            "verbo"
+          ]
+        },
+        {
+          "id": "verb-approach",
+          "front": "approach",
+          "back": "",
+          "imageFront": "assets/verbs/approach_frente.png",
+          "imageBack": "assets/verbs/approach_reverso.png",
+          "audio": "assets/verbs/approach_audio.mp3",
+          "tags": [
+            "verbo"
+          ]
+        },
+        {
+          "id": "verb-approve",
+          "front": "approve",
+          "back": "",
+          "imageFront": "assets/verbs/approve_frente.png",
+          "imageBack": "assets/verbs/approve_reverso.png",
+          "audio": "assets/verbs/approve_audio.mp3",
+          "tags": [
+            "verbo"
+          ]
+        },
+        {
+          "id": "verb-argue",
+          "front": "argue",
+          "back": "",
+          "imageFront": "assets/verbs/argue_frente.png",
+          "imageBack": "assets/verbs/argue_reverso.png",
+          "audio": "assets/verbs/argue_audio.mp3",
+          "tags": [
+            "verbo"
+          ]
+        },
+        {
+          "id": "verb-arm",
+          "front": "arm",
+          "back": "",
+          "imageFront": "assets/verbs/arm_frente.png",
+          "imageBack": "assets/verbs/arm_reverso.png",
+          "audio": "assets/verbs/arm_audio.mp3",
+          "tags": [
+            "verbo"
+          ]
+        },
+        {
+          "id": "verb-arrive",
+          "front": "arrive",
+          "back": "",
+          "imageFront": "assets/verbs/arrive_frente.png",
+          "imageBack": "assets/verbs/arrive_reverso.png",
+          "audio": "assets/verbs/arrive_audio.mp3",
+          "tags": [
+            "verbo"
+          ]
+        },
+        {
+          "id": "verb-arrange",
+          "front": "arrange",
+          "back": "",
+          "imageFront": "assets/verbs/arrange_frente.png",
+          "imageBack": "assets/verbs/arrange_reverso.png",
+          "audio": "assets/verbs/arrange_audio.mp3",
+          "tags": [
+            "verbo"
+          ]
+        },
+        {
+          "id": "verb-arrest",
+          "front": "arrest",
+          "back": "",
+          "imageFront": "assets/verbs/arrest_frente.png",
+          "imageBack": "assets/verbs/arrest_reverso.png",
+          "audio": "assets/verbs/arrest_audio.mp3",
+          "tags": [
+            "verbo"
+          ]
+        },
+        {
+          "id": "verb-articulate",
+          "front": "articulate",
+          "back": "",
+          "imageFront": "assets/verbs/articulate_frente.png",
+          "imageBack": "assets/verbs/articulate_reverso.png",
+          "audio": "assets/verbs/articulate_audio.mp3",
+          "tags": [
+            "verbo"
+          ]
+        },
+        {
+          "id": "verb-ascend",
+          "front": "ascend",
+          "back": "",
+          "imageFront": "assets/verbs/ascend_frente.png",
+          "imageBack": "assets/verbs/ascend_reverso.png",
+          "audio": "assets/verbs/ascend_audio.mp3",
+          "tags": [
+            "verbo"
+          ]
+        },
+        {
+          "id": "verb-ascribe",
+          "front": "ascribe",
+          "back": "",
+          "imageFront": "assets/verbs/ascribe_frente.png",
+          "imageBack": "assets/verbs/ascribe_reverso.png",
+          "audio": "assets/verbs/ascribe_audio.mp3",
+          "tags": [
+            "verbo"
+          ]
+        },
+        {
+          "id": "verb-ask",
+          "front": "ask",
+          "back": "",
+          "imageFront": "assets/verbs/ask_frente.png",
+          "imageBack": "assets/verbs/ask_reverso.png",
+          "audio": "assets/verbs/ask_audio.mp3",
+          "tags": [
+            "verbo"
+          ]
+        },
+        {
+          "id": "verb-aspire",
+          "front": "aspire",
+          "back": "",
+          "imageFront": "assets/verbs/aspire_frente.png",
+          "imageBack": "assets/verbs/aspire_reverso.png",
+          "audio": "assets/verbs/aspire_audio.mp3",
+          "tags": [
+            "verbo"
+          ]
+        },
+        {
+          "id": "verb-assault",
+          "front": "assault",
+          "back": "",
+          "imageFront": "assets/verbs/assault_frente.png",
+          "imageBack": "assets/verbs/assault_reverso.png",
+          "audio": "assets/verbs/assault_audio.mp3",
+          "tags": [
+            "verbo"
+          ]
+        },
+        {
+          "id": "verb-assist",
+          "front": "assist",
+          "back": "",
+          "imageFront": "assets/verbs/assist_frente.png",
+          "imageBack": "assets/verbs/assist_reverso.png",
+          "audio": "assets/verbs/assist_audio.mp3",
+          "tags": [
+            "verbo"
+          ]
+        },
+        {
+          "id": "verb-associate",
+          "front": "associate",
+          "back": "",
+          "imageFront": "assets/verbs/associate_frente.png",
+          "imageBack": "assets/verbs/associate_reverso.png",
+          "audio": "assets/verbs/associate_audio.mp3",
+          "tags": [
+            "verbo"
+          ]
+        },
+        {
+          "id": "verb-assort",
+          "front": "assort",
+          "back": "",
+          "imageFront": "assets/verbs/assort_frente.png",
+          "imageBack": "assets/verbs/assort_reverso.png",
+          "audio": "assets/verbs/assort_audio.mp3",
+          "tags": [
+            "verbo"
+          ]
+        },
+        {
+          "id": "verb-assume",
+          "front": "assume",
+          "back": "",
+          "imageFront": "assets/verbs/assume_frente.png",
+          "imageBack": "assets/verbs/assume_reverso.png",
+          "audio": "assets/verbs/assume_audio.mp3",
+          "tags": [
+            "verbo"
+          ]
+        },
+        {
+          "id": "verb-assure",
+          "front": "assure",
+          "back": "",
+          "imageFront": "assets/verbs/assure_frente.png",
+          "imageBack": "assets/verbs/assure_reverso.png",
+          "audio": "assets/verbs/assure_audio.mp3",
+          "tags": [
+            "verbo"
+          ]
+        },
+        {
+          "id": "verb-astonish",
+          "front": "astonish",
+          "back": "",
+          "imageFront": "assets/verbs/astonish_frente.png",
+          "imageBack": "assets/verbs/astonish_reverso.png",
+          "audio": "assets/verbs/astonish_audio.mp3",
+          "tags": [
+            "verbo"
+          ]
+        },
+        {
+          "id": "verb-astound",
+          "front": "astound",
+          "back": "",
+          "imageFront": "assets/verbs/astound_frente.png",
+          "imageBack": "assets/verbs/astound_reverso.png",
+          "audio": "assets/verbs/astound_audio.mp3",
+          "tags": [
+            "verbo"
+          ]
+        },
+        {
+          "id": "verb-attach",
+          "front": "attach",
+          "back": "",
+          "imageFront": "assets/verbs/attach_frente.png",
+          "imageBack": "assets/verbs/attach_reverso.png",
+          "audio": "assets/verbs/attach_audio.mp3",
+          "tags": [
+            "verbo"
+          ]
+        },
+        {
+          "id": "verb-attack",
+          "front": "attack",
+          "back": "",
+          "imageFront": "assets/verbs/attack_frente.png",
+          "imageBack": "assets/verbs/attack_reverso.png",
+          "audio": "assets/verbs/attack_audio.mp3",
+          "tags": [
+            "verbo"
+          ]
+        },
+        {
+          "id": "verb-attempt",
+          "front": "attempt",
+          "back": "",
+          "imageFront": "assets/verbs/attempt_frente.png",
+          "imageBack": "assets/verbs/attempt_reverso.png",
+          "audio": "assets/verbs/attempt_audio.mp3",
+          "tags": [
+            "verbo"
+          ]
+        },
+        {
+          "id": "verb-attenuate",
+          "front": "attenuate",
+          "back": "",
+          "imageFront": "assets/verbs/attenuate_frente.png",
+          "imageBack": "assets/verbs/attenuate_reverso.png",
+          "audio": "assets/verbs/attenuate_audio.mp3",
+          "tags": [
+            "verbo"
+          ]
+        },
+        {
+          "id": "verb-attest",
+          "front": "attest",
+          "back": "",
+          "imageFront": "assets/verbs/attest_frente.png",
+          "imageBack": "assets/verbs/attest_reverso.png",
+          "audio": "assets/verbs/attest_audio.mp3",
+          "tags": [
+            "verbo"
+          ]
+        },
+        {
+          "id": "verb-attract",
+          "front": "attract",
+          "back": "",
+          "imageFront": "assets/verbs/attract_frente.png",
+          "imageBack": "assets/verbs/attract_reverso.png",
+          "audio": "assets/verbs/attract_audio.mp3",
+          "tags": [
+            "verbo"
+          ]
+        },
+        {
+          "id": "verb-attribute",
+          "front": "attribute",
+          "back": "",
+          "imageFront": "assets/verbs/attribute_frente.png",
+          "imageBack": "assets/verbs/attribute_reverso.png",
+          "audio": "assets/verbs/attribute_audio.mp3",
+          "tags": [
+            "verbo"
+          ]
+        },
+        {
+          "id": "verb-auction",
+          "front": "auction",
+          "back": "",
+          "imageFront": "assets/verbs/auction_frente.png",
+          "imageBack": "assets/verbs/auction_reverso.png",
+          "audio": "assets/verbs/auction_audio.mp3",
+          "tags": [
+            "verbo"
+          ]
+        },
+        {
+          "id": "verb-augur",
+          "front": "augur",
+          "back": "",
+          "imageFront": "assets/verbs/augur_frente.png",
+          "imageBack": "assets/verbs/augur_reverso.png",
+          "audio": "assets/verbs/augur_audio.mp3",
+          "tags": [
+            "verbo"
+          ]
+        }
+      ]
+    }
+  ]
+}

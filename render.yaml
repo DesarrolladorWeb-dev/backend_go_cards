@@ -1,0 +1,14 @@
+# Blueprint de Render para el backend de LingoCards.
+# La variable DATABASE_URL se configura en el panel de Render (no se guarda aquí).
+services:
+  - type: web
+    name: lingo-cards-api
+    runtime: docker
+    region: ohio
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /health
+    envVars:
+      - key: DATABASE_URL
+        sync: false
+      - key: CORS_ORIGIN
+        value: "*"
